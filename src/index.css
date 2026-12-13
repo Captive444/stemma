@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@theme {
+  --color-navy: #0F2A4A; --color-accent: #1D4E89; --color-gold: #C59B27;
+  --color-paper: #F5F7FA; --color-line: #CBD5E1;
+  --font-sans: "Golos Text", system-ui, sans-serif;
+}
+body { @apply bg-paper text-navy font-sans antialiased; }
+:focus-visible { outline: 3px solid var(--color-gold); outline-offset: 2px; }
