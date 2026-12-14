@@ -29,11 +29,11 @@ export default function Landing({ go }: { go: (id: RouteId) => void }) {
       </section>
 
       <figure className="w-full max-w-md mx-auto">
-        <div className="grid grid-cols-2 gap-3"><Person name="Пётр" years="1921–1987" mark /><Person name="Анна" years="1924–2001" /></div>
+        <div className="grid grid-cols-2 gap-3"><Person name="Семён" years="1921–1987" mark /><Person name=" Анна" years="1924–2001" /></div>
         <Join /><Stem />
-        <div className="mx-auto w-1/2"><Person name="Николай" years="1950" /></div>
+        <div className="mx-auto w-1/2"><Person name="Александр" years="1950" /></div>
         <Stem />
-        <div className="mx-auto w-1/2"><Person name="Вы" years="ваша ветвь" /></div>
+        <div className="mx-auto w-1/2"><Person name="Денис" years="ваша ветвь" /></div>
         <figcaption className="mt-4 text-center text-sm text-slate-600">Пример: общий предок в золотой рамке связывает ветви</figcaption>
       </figure>
     </div>
